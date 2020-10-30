@@ -1,1 +1,1 @@
-Welcome to the finance wiki!
+Welcome to the finance wiki, eric!
